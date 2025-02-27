@@ -10,4 +10,4 @@
 
 ### Features
 
-Check for [Requirements](https://github.com/AuraSp/MERN-crud/wiki/2.-Requirements) and [How to run it](https://github.com/AuraSp/MERN-crud/wiki/3.-How-To-Run-It)
+Check for [Requirements](https://github.com/AuraSp/Redwood-Forest/wiki/Requirements) and [How to run it](https://github.com/AuraSp/Redwood-Forest/wiki/How-To-Run-It)
