@@ -2,4 +2,4 @@
 
 ## Development Tools
 
-Check for [How to run it](https://github.com/AuraSp/MERN-crud/wiki/3.-How-To-Run-It)
+Check for [How to run it](https://github.com/AuraSp/Redwood-Forest/wiki/How-To-Run-It)
