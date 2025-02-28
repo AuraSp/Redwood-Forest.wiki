@@ -1,3 +1,5 @@
+<a id="top"></a>
+
 ## Getting Started
 
 ###### *Node.js / PNPM*
@@ -96,3 +98,5 @@ pnpm install
 
   If the project doesn't open automatically in the browser, try accessing it manually at http://localhost:5173/Redwood-Forest/.
   Ensure that the required dependencies are installed and the server is running.
+
+[Go to Top](#top)
