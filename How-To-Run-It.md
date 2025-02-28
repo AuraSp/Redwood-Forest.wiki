@@ -99,4 +99,4 @@ pnpm install
   If the project doesn't open automatically in the browser, try accessing it manually at http://localhost:5173/Redwood-Forest/.
   Ensure that the required dependencies are installed and the server is running.
 
-[Go to Top](#top)
+<p align="right"><a href="#top">Go to Top</a></p>
