@@ -2,9 +2,9 @@
 
 ###### *Node.js / PNPM*
 - Install Node.js:
-  - Visit the official Node.js website: https://nodejs.org/.
-  - Choose the version suitable for your platform (LTS is recommended).
-  - Download and install the Node.js pre-built installer.
+  - Visit the official Node.js website: https://nodejs.org/
+  - Choose the version suitable for your platform (LTS is recommended)
+  - Download and install the Node.js pre-built installer
 - Install PNPM (Package Manager):
   - Run the following command to install PNPM globally:
   
