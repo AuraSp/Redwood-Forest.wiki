@@ -47,6 +47,12 @@ cd Redwood-Forest
 ```
 <br>
 
+## **🚨 Important: React Version Compatibility**
+
+#### **Caution: This project was built using React version <19. If you have React 19 or a higher version installed globally, it might cause compatibility issues or unexpected behavior. Please ensure that the react and react-dom versions specified in the package.json are respected during the installation. The required React version is specified, but it's good practice to double-check if you're upgrading or changing your global React version**
+
+<br>
+
 ###### *Running the Project*
 1. Open Visual Studio Code
 2. Open Integrated Terminal
@@ -67,7 +73,26 @@ pnpm dev /or/ pnpm run dev
 
 <br>
 
-### *Troubleshooting*
+## Troubleshooting
 
-    If the project doesn't open automatically in the browser, try accessing it manually at http://localhost:5173/Redwood-Forest/.
-    Ensure that the required dependencies are installed and the server is running.
+&nbsp;&nbsp;&nbsp;&nbsp;_**React Version Issues:**_
+
+If you experience issues related to React or mismatched versions, make sure you are using the correct React version specified in the package.json. You can use the following command to check the installed version:
+
+```bash
+pnpm list react
+```
+
+&nbsp;&nbsp;&nbsp;&nbsp;_**Clearing the Cache:**_
+
+If you encounter issues related to pnpm, try clearing the cache and reinstalling the dependencies:
+
+```bash
+pnpm store prune
+pnpm install
+```
+
+&nbsp;&nbsp;&nbsp;&nbsp;_**Accessing URL link:**_
+
+  If the project doesn't open automatically in the browser, try accessing it manually at http://localhost:5173/Redwood-Forest/.
+  Ensure that the required dependencies are installed and the server is running.
