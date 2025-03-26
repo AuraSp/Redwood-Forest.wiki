@@ -88,31 +88,34 @@ Both methods require a `.env` file with the MongoDB connection information.
 - Before running the server, you need to build the project, which will transpile the code and create a dist folder with the compiled files.
   - Run the following command to build the project:
 
-   ```bash
+```bash
 pnpm run build
-   ```
+```
   - This will generate the `dist` folder, which contains the production-ready code.
+
+<br>
 
 ##### *Ensure you have a `.env` file:*
 - The `.env` file should contain your MongoDB connection string to connect to the database and PORT. Make sure it's properly set up as follows:
 
-   ```bash
+```bash
 MONGO_URI=mongodb+srv://your-username:your-password@cluster0.mongodb.net/your-database?retryWrites=true&w=majority
 PORT=3001  # You can change this to any available port you prefer
-   ```
+```
 
 - If you're using a local MongoDB instance, you can use this format instead:
    
-   ```bash
+```bash
 MONGO_URI=mongodb://localhost:27017/your-database
-   ```
+```
+<br>
 
 ###### *Run the server:*
 - After building the project and ensuring your `.env` file is configured correctly, run the server using the following command:
   
-   ```bash
+```bash
 node dist/server.js
-  ```
+```
 This will start the server using the built `dist` folder. It’s typically used in **production environments.**
 
 <br>
@@ -126,25 +129,29 @@ This will start the server using the built `dist` folder. It’s typically used 
 - Before running the server, you need to build the project, which will transpile the code and create a dist folder with the compiled files.
   - Run the following command to build the project:
 
-  ```bash
-  pnpm run build
-  ```
+```bash
+pnpm run build
+```
   - This will generate the `dist` folder, which contains the production-ready code.
+
+<br>
 
 ##### *Ensure you have a `.env` file:*
 
 - The `.env` file should contain your MongoDB connection string to connect to the database. Make sure it's properly set up as follows:
 
-   ```bash
-   MONGO_URI=mongodb+srv://your-username:your-password@cluster0.mongodb.net/your-database?retryWrites=true&w=majority
-   PORT=3001  # You can change this to any available port you prefer
-   ```
+```bash
+MONGO_URI=mongodb+srv://your-username:your-password@cluster0.mongodb.net/your-database?retryWrites=true&w=majority
+PORT=3001  # You can change this to any available port you prefer
+```
 
 - If you're using a local MongoDB instance, you can use this format instead:
    
-   ```bash
-   MONGO_URI=mongodb://localhost:27017/your-database
-   ```
+```bash
+MONGO_URI=mongodb://localhost:27017/your-database
+```
+
+<br>
 
 ###### *Run the server:*
 - After building the project and ensuring your `.env` file is configured correctly, run the server using the following command:
@@ -160,7 +167,7 @@ This will start the server using the built `dist` folder. It’s typically used 
 - As with the production setup, you need a `.env` file with the MongoDB connection string. Ensure that it has the following:
 
 ```bash
-  MONGO_URI=mongodb+srv://your-username:your-password@cluster0.mongodb.net/your-database?retryWrites=true&w=majority
+MONGO_URI=mongodb+srv://your-username:your-password@cluster0.mongodb.net/your-database?retryWrites=true&w=majority
 ```  
 - For a local MongoDB instance:
 
@@ -173,7 +180,7 @@ MONGO_URI=mongodb://localhost:27017/your-database
 - If you haven't already installed the project dependencies, run:
 
 ```bash
-   pnpm install /or/ pnpm i
+pnpm install /or/ pnpm i
 ```
 
 > **Note:** This will set up the necessary packages (Cors, Axios, Windston, Nodedemon etc.) for the project.
@@ -183,7 +190,7 @@ MONGO_URI=mongodb://localhost:27017/your-database
 ###### *Run the server in development mode:*
 - To run the server in development mode  (using tools like `nodemon` or `ts-node`), run:
 
-``bash
+```bash
 pnpm dev /or/ pnpm run dev
 ```
 
@@ -198,6 +205,7 @@ pnpm dev /or/ pnpm run dev
 ```bash
 pnpm install /or/ pnpm i
 ```
+
 > **Note:** This will set up the necessary packages (TypeScript, Bootstrap, SCSS, etc.) for the project.
 
 4. Start the Development Server
